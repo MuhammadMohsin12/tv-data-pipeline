@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+output/
+*.egg-info/
+dist/
+build/
+.venv/
+.env
+*.log
+.DS_Store
+data/sample_broadcasts.csv
